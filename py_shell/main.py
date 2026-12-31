@@ -1,11 +1,12 @@
-import sys
-
-from src import parse
+from src import parse, prompt
 
 
-def main(args: list[str]) -> None:
-    parse.parse(args)
+def main() -> None:
+    while True:
+        command: str = prompt.prompt()
+        parse.parse(command)
+        print()  # new prompt to have space above
 
 
-if __name__ == "__main__":
-    main(sys.argv)
+if __name__ == '__main__':
+    main()
