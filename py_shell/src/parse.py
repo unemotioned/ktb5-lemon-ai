@@ -1,5 +1,4 @@
-from .ls import ls
-from .pwd import pwd
+from src.commands import ls, pwd
 
 
 def parse(input: str) -> None:
