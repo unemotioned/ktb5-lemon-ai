@@ -4,11 +4,19 @@ Implement shell and commands in Python.
 
 ---
 
+## Usage
+
+```sh
+python3 main.py
+```
+
+---
+
 ## TODOs
 
 - [ ] prompt
-  - [ ] current directory
-  - [ ] user directory
+  - [x] current directory
+  - [ ] host name, user name
 
 - [ ] commands
   - [x] pwd
