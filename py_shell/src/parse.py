@@ -10,3 +10,5 @@ def parse(input: str) -> None:
             pwd()
         case 'ls':
             ls()
+        case _:
+            pass
