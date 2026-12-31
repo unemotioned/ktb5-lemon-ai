@@ -11,14 +11,15 @@ Implement shell and commands in Python.
   - [ ] user directory
 
 - [ ] commands
-  - [ ] ls / ls ~/foobar
+  - [-] pwd
   - [ ] cd .. / cd foo/bar
+  - [ ] ls / ls ~/foobar
   - [ ] mkdir -vp
   - [ ] touch
-  - [ ] cat
-  - [ ] grep
   - [ ] rm -rf
   - [ ] cp -r
   - [ ] mv
+  - [ ] cat
+  - [ ] grep
   - [ ] clear
-  - [-] pwd
+  - [ ] exit
