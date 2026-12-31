@@ -4,7 +4,11 @@ from src import parse, prompt
 def main() -> None:
     while True:
         command: str = prompt.prompt()
-        parse.parse(command)
+
+        result: int = parse.parse(command)
+        if result != 0:
+            break
+
         print()  # new prompt to have space above
 
 

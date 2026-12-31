@@ -35,4 +35,4 @@ python3 main.py
   - [ ] cat
   - [ ] grep
   - [ ] clear
-  - [ ] exit
+  - [x] exit

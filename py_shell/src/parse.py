@@ -1,14 +1,20 @@
-from src.commands import ls, pwd
+from src.commands import exit, ls, pwd
 
 
-def parse(input: str) -> None:
+def parse(input: str) -> int:
+    result = 0
+
     if len(input) == 0:
-        return
+        return result
 
     match input:
         case 'pwd':
-            pwd()
+            result = pwd()
         case 'ls':
-            ls()
+            result = ls()
+        case 'exit':
+            result = exit()
         case _:
             pass
+
+    return result

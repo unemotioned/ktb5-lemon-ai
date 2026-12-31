@@ -1,5 +1,6 @@
 import os
 
 
-def pwd() -> None:
+def pwd() -> int:
     print(os.getcwd())
+    return 0
