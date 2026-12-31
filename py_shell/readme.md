@@ -20,10 +20,10 @@ python3 main.py
 
 - [ ] commands
   - [x] pwd
-  - [ ] cd .. / cd foo/bar
-    - [ ] cd
-    - [ ] cd ..
-    - [ ] cd <path/to/directory>
+  - [x] cd .. / cd foo/bar
+    - [x] cd
+    - [x] cd ..
+    - [x] cd <path/to/directory>
   - [ ] ls
     - [x] ls
     - [ ] ls <directory>

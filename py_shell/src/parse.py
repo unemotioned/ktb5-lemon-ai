@@ -1,4 +1,4 @@
-from src.commands import exit, ls, pwd
+from src.commands import *
 
 
 def parse(input: str) -> int:
@@ -7,11 +7,18 @@ def parse(input: str) -> int:
     if len(input) == 0:
         return result
 
-    match input:
+    # 1st split into cmd
+    # rest into *args
+    cmd, *args = input.strip().split()
+
+    match cmd:
         case 'pwd':
             result = pwd()
         case 'ls':
+            # TODO: Take `*args`
             result = ls()
+        case 'cd':
+            result = cd(*args)
         case 'exit':
             result = exit()
         case _:
