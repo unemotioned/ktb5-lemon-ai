@@ -1,11 +1,11 @@
 from .cd import cd
 from .ls import ls
-from .exit import exit
+from .my_exit import my_exit
 from .pwd import pwd
 
 __all__ = [
     'cd',
     'ls',
-    'exit',
+    'my_exit',
     'pwd',
 ]

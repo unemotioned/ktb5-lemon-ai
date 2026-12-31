@@ -20,7 +20,7 @@ def parse(input: str) -> int:
         case 'cd':
             result = cd(*args)
         case 'exit':
-            result = exit()
+            result = my_exit()
         case _:
             pass
 
